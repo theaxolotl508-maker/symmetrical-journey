@@ -1,0 +1,9 @@
+{
+	"ip":"Pikili6731.aternos.me",
+	"port": 22622,
+	"name": "pepito_elpro56",
+	"auto-night-skip":"false",
+	"login-enabled":"false",
+	"register-cmd":"/register MR_MR121 MR_MR121",
+	"login-cmd":"/login MR_MR121"
+}
